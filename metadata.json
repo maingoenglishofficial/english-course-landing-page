@@ -1,0 +1,6 @@
+{
+  "name": "English Course Landing Page",
+  "description": "A minimalist landing page for an English breakthrough course, featuring high-contrast messaging and interactive future outcome mapping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
